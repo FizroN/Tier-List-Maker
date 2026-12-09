@@ -1,0 +1,71 @@
+.tierlist-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 1rem;
+}
+
+.tier-row {
+  display: flex;
+  align-items: flex-start;
+  margin: 5px 0;
+}
+
+.tier-label {
+  width: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /*padding: 5px;*/
+}
+
+.tier-content {
+  flex-grow: 1;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+  min-height: 4.5rem;
+}
+.tier-item {
+  width: 4rem;
+  height: 4rem;
+  object-fit: cover;
+  margin-right: 10px;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: grab;
+}
+
+
+
+.tier-left-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  background-color: #222;
+}
+
+.delete-tier-button {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.delete-tier-button:hover {
+  color: #ff4444;
+}
+.tier-row, .tier-content {
+  max-width: 100%;
+  overflow: visible;
+  box-sizing: border-box;
+}
+.tier-left-controls, .tier-label {
+  align-self: stretch;      /* take on the full height of the tier-row */
+  display: flex;
+  align-items: center;      /* then center their content vertically */
+  justify-content: center;
+  flex-shrink: 0;
+}
